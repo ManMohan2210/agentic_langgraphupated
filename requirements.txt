@@ -2,4 +2,5 @@ langgraph
 langchain
 langsmith
 python-dotenv
-langchain_groq
+langchain-groq 
+langchain_tavily
